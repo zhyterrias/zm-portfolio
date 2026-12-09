@@ -34,3 +34,4 @@ check back soon!!
 - Email: zhyterrias@gmail.com
 - GitHub: [github.com/zhyterrias](https://github.com/zhyterrias)
 - LinkedIn: https://linkedin.com/in/zhyterrias
+- Resume: [View my resume (PDF)](currentresumeZhy%27TerriasMadison.pdf)
